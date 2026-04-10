@@ -1,0 +1,29 @@
+/*
+===========================================================================================
+Problem Name:Average Population
+Platfrom:HackerRank
+Link:https://www.hackerrank.com/challenges/revising-aggregations-sum/problem
+===========================================================================================
+*/
+--------------------------------------------------------------------------------------------
+-- Problem Desciption
+---------------------------------------------------------------------------------------------
+--Query the average population for all cities in CITY, rounded down to the nearest integer.
+
+--Input Format
+
+--The CITY table is described as follows: CITY.jpg
+----------------------------------------------------------------------------------------------
+-- Solution 
+----------------------------------------------------------------------------------------------
+SELECT FLOOR(
+    AVG(POPULATION)
+) 
+FROM CITY;
+-----------------------------------------------------------------------------------------------
+--Explanation 
+----------------------------------------------------------------------------------------------
+-- The query calculates the average population from the CITY table.
+-- The AVG function is used to compute the mean value of the population column.
+-- FLOOR is applied to round the result down to the nearest integer.
+---------------------------------------------------------------------------------------------

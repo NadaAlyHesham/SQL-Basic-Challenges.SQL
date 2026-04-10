@@ -1,0 +1,28 @@
+/*
+===========================================================================================
+Problem Name:Population Density Difference
+Platfrom:HackerRank
+Link:https://www.hackerrank.com/challenges/population-density-difference/problem
+===========================================================================================
+*/
+--------------------------------------------------------------------------------------------
+-- Problem Desciption
+---------------------------------------------------------------------------------------------
+--Query the difference between the maximum and minimum populations in CITY.
+
+--Input Format
+
+--The CITY table is described as follows: CITY.jpg
+---------------------------------------------------------------------------------------------
+-- Solution 
+----------------------------------------------------------------------------------------------
+SELECT MAX(POPULATION) -  MIN(POPULATION) AS DIFFERENCE
+FROM CITY;
+---------------------------------------------------------------------------------------------
+--Explanation 
+----------------------------------------------------------------------------------------------
+-- The query calculates the difference between the highest and lowest population values in the CITY table.
+-- The MAX function is used to retrieve the maximum population.
+-- The MIN function is used to retrieve the minimum population.
+-- The result is computed by subtracting the minimum value from the maximum value.
+---------------------------------------------------------------------------------------------------------------

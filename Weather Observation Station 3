@@ -1,0 +1,28 @@
+/*
+===========================================================================================
+Problem Name:Weather Observation Station 3
+Platfrom:HackerRank
+Link:https://www.hackerrank.com/challenges/weather-observation-station-3/problem
+===========================================================================================
+*/
+--------------------------------------------------------------------------------------------
+-- Problem Desciption
+---------------------------------------------------------------------------------------------
+--Query a list of CITY names from STATION for cities that have an even ID number. Print the results in any order, but exclude duplicates from the answer.
+--The STATION table is described as follows:
+--Station.jpg
+--where LAT_N is the northern latitude and LONG_W is the western longitude.
+--------------------------------------------------------------------------------------------
+-- Solution 
+---------------------------------------------------------------------------------------------
+SELECT CITY FROM STATION 
+WHERE MOD(ID,2)=0
+GROUP BY CITY;
+--------------------------------------------------------------------------------------------
+--Explanation 
+-------------------------------------------------------------------------------------------
+---- The query selects city names from the STATION table.
+-- The WHERE clause filters rows where the ID is even.
+-- MOD(ID, 2) = 0 ensures that only even ID values are returned.
+-- DISTINCT is used to remove duplicate city names from the result.
+--------------------------------------------------------------------------------------------- 
